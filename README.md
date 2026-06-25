@@ -1,4 +1,4 @@
-# Projeto 1
+# Welcome Pulse
 
 Este projeto é uma página simples em HTML, CSS e JavaScript com interação visual.
 
